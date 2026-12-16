@@ -1,14 +1,37 @@
-html {
-  font-size: 150%;
-  background-color: rgb(9, 10, 14);
+/* Popup container - can be anything you want */
+ body {
+            text-align: center;
+            background-color: #171927;
+        }
+
+        .popup {
+            visibility: hidden;
+            position: fixed;
+            top: 30%;
+            left: 80%;
+            transform: translate(-50%, -50%);
+            width: 200px;
+            height: 150px;
+            padding: 20px;
+            border-radius: 8px;
+                background-color: antiquewhite;
+            box-shadow:
+                0 0 20px rgba(0, 0, 0, 0.3);
+            z-index: 1000;
+            transition: visibility 0.3s ease;
+        }
+
+button {
+    background-color:#171927;
+    border: none;
 }
 
-h1 {
-    color: orange;
+p {
 }
 
-/* Make images responsive */
 img {
-  max-width: 25%;
-  /* display: block; */
+    max-width: 50%;
 }
+        .popup.show {
+            visibility: visible;
+        }
