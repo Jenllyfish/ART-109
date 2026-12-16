@@ -1,0 +1,14 @@
+html {
+  font-size: 150%;
+  background-color: rgb(9, 10, 14);
+}
+
+h1 {
+    color: orange;
+}
+
+/* Make images responsive */
+img {
+  max-width: 25%;
+  /* display: block; */
+}
