@@ -4,7 +4,7 @@
             background-color: #171927;
         }
 
-        .popup {
+    .popup {
             visibility: hidden;
             position: fixed;
             top: 30%;
@@ -20,6 +20,7 @@
             z-index: 1000;
             transition: visibility 0.3s ease;
         }
+
 
 button {
     background-color:#171927;
